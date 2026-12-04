@@ -1,4 +1,4 @@
-#!/home/zpc/miniconda3/envs/gpaw/bin/python
+#!~/bin/python3
 # -*- coding: utf-8 -*-
 """
 vasp2qe.py - VASP to Quantum ESPRESSO Input Converter
