@@ -1,4 +1,4 @@
-#!/home/zpc/miniconda3/envs/gpaw/bin/python
+#!/usr/bin/python3
 """
 POSCAR ↔ STRUCT_IN 格式转换工具
 
