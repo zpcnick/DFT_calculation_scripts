@@ -1,4 +1,4 @@
-#!/home/zpc/miniconda3/envs/gpaw/bin/python3
+#!~/bin/python3
 """
 Quantum ESPRESSO MSD / diffusion analysis.
 
